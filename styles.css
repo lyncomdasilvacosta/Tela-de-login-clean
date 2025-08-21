@@ -40,11 +40,11 @@ body {
 }
 
 .welcome {
-    text-align: center;  /* centraliza horizontalmente */
-    font-size: 15px;     /* tamanho específico para essa frase */
-    margin-top: 10px;    /* distância do h1 */
-    color: white;        /* visível sobre o fundo */
-    font-style: normal;  /* não fica itálico */
+    text-align: center; 
+    font-size: 15px;     
+    margin-top: 10px;   
+    color: white;        
+    font-style: normal;  
 }
 
 .inputbox {
